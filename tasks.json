@@ -1,0 +1,23 @@
+[
+  {
+    "source_email_id": "m1",
+    "task": "Shromáždit metriky",
+    "assignee": "Honza",
+    "due_iso": "2025-06-04T12:00:00+02:00",
+    "priority": "med"
+  },
+  {
+    "source_email_id": "m2",
+    "task": "Poslat zpětnou vazbu",
+    "assignee": "Petr",
+    "due_iso": "2025-06-05T16:00:00+02:00",
+    "priority": "med"
+  },
+  {
+    "source_email_id": "m3",
+    "task": "Poslat tabulku",
+    "assignee": "Honza",
+    "due_iso": "2025-06-05T12:00:00+02:00",
+    "priority": "high"
+  }
+]
